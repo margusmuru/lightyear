@@ -2,7 +2,6 @@
   "client_id": "https://margusmuru.github.io/lightyear/tb2-dev.json",
   "client_name": "tb2-dev",
   "redirect_uris": [
-    "https://tradebot.margusm.dev/settings/lightyear/callback",
     "http://127.0.0.1/callback"
   ],
   "grant_types": ["authorization_code", "refresh_token"],
