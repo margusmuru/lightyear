@@ -3,7 +3,7 @@
   "client_name": "tb2-dev",
   "redirect_uris": [
     "http://127.0.0.1/callback",
-    "https://localhost/settings/lightyear/callback"
+    "https://localhost:4200/settings/lightyear/callback"
 ],
   "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
